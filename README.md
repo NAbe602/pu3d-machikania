@@ -3,7 +3,7 @@
 Raspberry Pico 2 等で動く BASIC コンパイラ
 [MACHIKANIA](https://github.com/machikania/phyllosoma)（Type PU、NTSC出力）用の
 3Dビル群フライトプログラムです。Museと相談しながら作りました。
-MACHIKANIA Type PU Ver 1.6.0 (RP2350-ZERO オーバークロック) で動作堪忍しています。
+MACHIKANIA Type PU Ver 1.6.0 (RP2350-ZERO オーバークロック) で動作確認しています。
 
 
 直方体で構成されたビル群を俯瞰して飛び回ります。
