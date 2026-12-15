@@ -3,12 +3,14 @@
 Raspberry Pi Pico / Pico 2 等で動く BASIC コンパイラ
 [MACHIKANIA](https://github.com/machikania/phyllosoma)（Type PU、NTSC出力）用の
 3Dビル群フライトプログラムです。Museと相談しながら作りました。
+MACHIKANIA Type PU Ver 1.6.0 で動作堪忍しています。
+
 
 直方体で構成されたビル群を俯瞰して飛び回ります。
 陰線処理（ペインター法）、手動操縦、衝突判定、ソリッド表示＋窓の明かり、
 ヘリポートへの着陸判定まで実装しています。実機で30FPS以上で動作します。
 
-![SOL版シミュレーション](images/pu3d-sol-preview.png)
+![SOL版シミュレーション](images/pu3d00.jpg)
 
 *SOL版の画面イメージ（実機と同じ描画ロジックによるPCシミュレーション）*
 
