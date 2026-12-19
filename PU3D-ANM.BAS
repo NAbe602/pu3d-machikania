@@ -74,8 +74,8 @@ FOR I=1 TO 5
 NEXT
 
 FILLON=1
-REM Anaglyph settings tuned on TV video-in (2026-12-17)
-SEP#=2.4: REDV=160: GRNV=118
+REM Anaglyph settings tuned on TV video-in (2026-12-19)
+SEP#=1.2: REDV=100: GRNV=80
 ADJ=0: MODE=0: PREVK=0
 REM THICK=1 draws outlines twice, offset by (1,1) pixel
 THICK=1
@@ -184,11 +184,11 @@ DO
 
   REM --- stay above ground and near the city ---
   IF eyeY#<2.0 THEN eyeY#=2.0
-  IF eyeY#>90.0 THEN eyeY#=90.0
-  IF eyeX#<-40.0 THEN eyeX#=-40.0
-  IF eyeX#>100.0 THEN eyeX#=100.0
-  IF eyeZ#<-40.0 THEN eyeZ#=-40.0
-  IF eyeZ#>100.0 THEN eyeZ#=100.0
+  IF eyeY#>200.0 THEN eyeY#=200.0
+  IF eyeX#<-80.0 THEN eyeX#=-80.0
+  IF eyeX#>200.0 THEN eyeX#=200.0
+  IF eyeZ#<-80.0 THEN eyeZ#=-80.0
+  IF eyeZ#>200.0 THEN eyeZ#=200.0
 
   REM --- pitch limit: -80 (down) to +60 (up) ---
   IF eyePitch#<-80.0 THEN eyePitch#=-80.0
