@@ -197,8 +197,10 @@ DO
   IF eyeZ#>100.0 THEN eyeZ#=100.0
 
   REM --- pitch limit: -10 (down) to +10 (up) degrees ---
-  IF eyePitch#<-10.0 THEN eyePitch#=-10.0
-  IF eyePitch#>10.0 THEN eyePitch#=10.0
+  IF TSTATE!=4 THEN
+    IF eyePitch#<-10.0 THEN eyePitch#=-10.0
+    IF eyePitch#>10.0 THEN eyePitch#=10.0
+  ENDIF
 
   REM --- on the ground pad at the start point (-30,-30)? ---
   LANDED=0
@@ -212,6 +214,18 @@ DO
   IF TSTATE=2 THEN TTIME#=FLOAT#((DRAWCOUNT()-TSTART) AND 65535)/60.0
   IF TSTATE=2 AND LANDED THEN
     TSTATE=4: TCLEAR#=TTIME#: SOUND FANFARE
+    REM Clear view: rise up and look over the city and fireworks
+    eyeX#=-45.0: eyeY#=55.0: eyeZ#=-45.0
+    eyeYaw#=-45.0: eyePitch#=-25.0
+    REM Clear view: rise up and look over the city and fireworks
+    eyeX#=-45.0: eyeY#=55.0: eyeZ#=-45.0
+    eyeYaw#=-45.0: eyePitch#=-25.0
+    REM Clear view: rise up and look over the city and fireworks
+    eyeX#=-45.0: eyeY#=55.0: eyeZ#=-45.0
+    eyeYaw#=-45.0: eyePitch#=-25.0
+    REM Clear view: rise up and look over the city and fireworks
+    eyeX#=-45.0: eyeY#=55.0: eyeZ#=-45.0
+    eyeYaw#=-45.0: eyePitch#=-25.0
     GOSUB RegisterScore
   ENDIF
   REM Game over when remaining boxes exceed all possible rounds:
